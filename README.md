@@ -10,6 +10,12 @@
   <img src="release/screens/09-night.png" width="225" alt="Ночная тема">
 </p>
 
+## Установить на Android
+
+[Скачать APK](https://github.com/dir4ik05/sudoku-grove/releases/download/v1.2.0-test/grove-1.2.0-test.apk) · [Скачать ZIP с APK](https://github.com/dir4ik05/sudoku-grove/releases/download/v1.2.0-test/Sudoku-1.2.0-Android.zip) · [Все файлы версии 1.2.0](https://github.com/dir4ik05/sudoku-grove/releases/tag/v1.2.0-test)
+
+Тестовая версия для Android 7.0 и новее. Если телефон блокирует загрузку APK, можно извлечь тот же файл из ZIP. Для сохранения прогресса обновляйте приложение поверх версии с той же подписью.
+
 ## Продолжить разработку
 
 Проект самодостаточен. Откройте корень с `pubspec.yaml`, посмотрите [текущее состояние](PROJECT_STATE.md), [архитектуру](ARCHITECTURE.md) и [инструкции для агента](AGENTS.md). Встроенный пакет `packages/game_core` уже находится в дереве исходников. При изменении версии или оформления примените `game.json` командой `python3 tool/configure.py`.
