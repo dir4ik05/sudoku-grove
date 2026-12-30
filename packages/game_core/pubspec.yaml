@@ -1,0 +1,11 @@
+name: game_core
+description: BYKOV shared offline game components.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: ^3.14.0
+dependencies:
+  material_ui: ^1.14.0
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.5

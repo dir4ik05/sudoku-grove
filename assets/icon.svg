@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="glass" x2="0.84" y2="1"><stop stop-color="#bdb4ff"/><stop offset=".46" stop-color="#8062ed"/><stop offset="1" stop-color="#482397"/></linearGradient>
+<linearGradient id="tile" x2=".28" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dedaff"/></linearGradient>
+<linearGradient id="mint" x2="0" y2="1"><stop stop-color="#bcfff9"/><stop offset="1" stop-color="#44ebdf"/></linearGradient>
+<rect id="key" width="192" height="192" rx="39" stroke-width="8" stroke="#fff" stroke-opacity=".62"/>
+<g id="grid"><use href="#key"/><use href="#key" x="226"/><use href="#key" x="452"/><use href="#key" y="226"/><use href="#key" x="452" y="226"/><use href="#key" x="226" y="452"/><use href="#key" y="452"/></g>
+</defs>
+<rect width="1024" height="1024" fill="url(#glass)"/>
+<g transform="translate(190 190)">
+<use href="#grid" y="20" fill="#5842bc"/>
+<use href="#grid" fill="url(#tile)"/>
+<use href="#key" x="226" y="226" fill="url(#mint)"/>
+<path d="M518 455H578V517H640V577H578V639H518V577H456V517H518Z" fill="#9efff4"/>
+</g></svg>

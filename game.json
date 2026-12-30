@@ -1,0 +1,7 @@
+{
+  "slug":"sudoku", "name":"Судоку Роща", "id":"ru.bykovgames.sudoku",
+  "version":"1.2.0+3", "icon":"assets/icon.svg", "accent":"5735BF", "paper":"F4F1F8",
+  "font":"Manrope", "languages":["ru","en"],
+  "modules":["daily","statistics","guide","settings"],
+  "ads":{"android":"","ios":""}, "analytics":{"android":"","ios":""}
+}

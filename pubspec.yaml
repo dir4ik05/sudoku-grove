@@ -1,0 +1,31 @@
+name: sudoku
+description: An offline Sudoku game for Android and iOS.
+publish_to: none
+version: 1.2.0+3
+environment:
+  sdk: ^3.14.0
+dependencies:
+  material_ui: ^1.14.0
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  game_core:
+    path: packages/game_core
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Lora
+      fonts:
+        - asset: assets/fonts/lora.ttf
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/manrope.ttf
+  assets:
+    - assets/music/
+    - assets/fonts/lora.txt
+    - assets/fonts/manrope.txt
